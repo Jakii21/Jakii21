@@ -1,4 +1,3 @@
-````html
 <!--
   Aiki's GitHub Profile README
   Before publishing:
@@ -37,7 +36,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 
 - 🎯 **Current focus:** Building practical, job-ready Data Analytics skills.
 - 🧭 **Long-term direction:** Data Engineering and scalable data workflows.
-- 🧰 **What I'm working with:** SQL, Python, MySQL, PostgreSQL, Git, Docker, Bash, Excel, and Power BI.
+- 🧰 **What I'm working with:** SQL, Python, MySQL, PostgreSQL, Git, Docker, and Bash.
 - 📌 **My approach:** Learn by building, document the process, and explain the results clearly.
 
 ## 🧩 What You'll Find in My Portfolio
@@ -130,51 +129,51 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 
   ```text
   [Data Source]  →  [Ingestion]  →  [Transformation]  →  [Database / Storage]
-````
+  ```
 
-|                     | Details                                              |
-| ------------------- | ---------------------------------------------------- |
-| **Tools**           | [e.g. Python, PostgreSQL, Docker, Bash]              |
-| **Input**           | [Source and format of the data]                      |
-| **Transformations** | [Cleaning, validation, deduplication, etc.]          |
-| **Output**          | [Database, tables, or files produced]                |
-| **Key learning**    | [What you learned about building reliable workflows] |
+  | | Details |
+  |---|---|
+  | **Tools** | [e.g. Python, PostgreSQL, Docker, Bash] |
+  | **Input** | [Source and format of the data] |
+  | **Transformations** | [Cleaning, validation, deduplication, etc.] |
+  | **Output** | [Database, tables, or files produced] |
+  | **Key learning** | [What you learned about building reliable workflows] |
 
-&#x20; \<p>\<a href="[https://github.com/YOUR_GITHUB_USERNAME/PROJECT_03_REPOSITORY](https://github.com/YOUR_GITHUB_USERNAME/PROJECT_03_REPOSITORY)">\<img src="[https://img.shields.io/badge/View%20project-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View%20project-181717?style=for-the-badge\&logo=github)" alt="View project repository" />\</a>\</p> \</details>
+  <p><a href="https://github.com/YOUR_GITHUB_USERNAME/PROJECT_03_REPOSITORY"><img src="https://img.shields.io/badge/View%20project-181717?style=for-the-badge&logo=github" alt="View project repository" /></a></p>
+</details>
 
-\<!-- Add more projects by copying one of the \<details> blocks above. -->
+<!-- Add more projects by copying one of the <details> blocks above. -->
 
 ---
 
 ## 🛠️ Languages & Tools
 
-\<p align="center">
-&#x20; \<a href="[https://www.gnu.org/software/bash/](https://www.gnu.org/software/bash/)" target="\_blank" rel="noreferrer">\<img src="[https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg](https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg)" alt="Bash" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.docker.com/](https://www.docker.com/)" target="\_blank" rel="noreferrer">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg)" alt="Docker" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank" rel="noreferrer">\<img src="[https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg](https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg)" alt="Git" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.java.com/](https://www.java.com/)" target="\_blank" rel="noreferrer">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" alt="Java" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank" rel="noreferrer">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg)" alt="MySQL" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.postgresql.org/](https://www.postgresql.org/)" target="\_blank" rel="noreferrer">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg)" alt="PostgreSQL" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.python.org/](https://www.python.org/)" target="\_blank" rel="noreferrer">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg)" alt="Python" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://www.microsoft.com/en-us/microsoft-365/excel](https://www.microsoft.com/en-us/microsoft-365/excel)" target="\_blank" rel="noreferrer">\<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon/icons/excel/excel-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon/icons/excel/excel-original.svg)" alt="Excel" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://powerbi.microsoft.com/](https://powerbi.microsoft.com/)" target="\_blank" rel="noreferrer">\<img src="[https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg](https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg)" alt="Power BI" width="48" height="48" />\</a>\&nbsp;\&nbsp;
-&#x20; \<a href="[https://github.com/features/actions](https://github.com/features/actions)" target="\_blank" rel="noreferrer">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg)" alt="GitHub Actions / CI/CD" width="48" height="48" />\</a>
-\</p>
+<p align="center">
+  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="Bash" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://www.java.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/excel/excel-original.svg" alt="Excel" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://powerbi.microsoft.com/" target="_blank" rel="noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" alt="Power BI" width="48" height="48" /></a>&nbsp;&nbsp;
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions CI/CD" width="48" height="48" /></a>
+</p>
 
-\<p align="center">
-&#x20; \<sub>Bash · Docker · Git · Java · MySQL · PostgreSQL · Python · Excel · Power BI · CI/CD (GitHub Actions)\</sub>
-\</p>
+<p align="center">
+  <sub>Bash · Docker · Git · Java · MySQL · PostgreSQL · Python · Excel · Power BI · CI/CD</sub>
+</p>
 
 ---
 
 ## 📈 GitHub at a Glance
 
-\<!-- Replace YOUR_GITHUB_USERNAME below. These cards are optional and are loaded from github-readme-stats. -->
-
-\<div align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="Aiki's GitHub statistics" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages on Aiki's public repositories" />
-\</div>
+<!-- Replace YOUR_GITHUB_USERNAME below. These cards are optional and are loaded from github-readme-stats. -->
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Aiki's GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages on Aiki's public repositories" />
+</div>
 
 ---
 
@@ -189,13 +188,12 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 I'm always glad to connect with fellow data professionals, learn from the community, and hear about opportunities to contribute and grow.
 
 - **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **Email:** [[YOUR_EMAIL@example.com](mailto\:YOUR_EMAIL@example.com)]
+- **Email:** [YOUR_EMAIL@example.com]
 - **Portfolio / Resume:** [YOUR_PORTFOLIO_OR_RESUME_URL]
 
-\<div align="center">
-&#x20; \<br />
-&#x20; \<i>“Stay curious. Keep building. Let the work speak.”\</i>
-&#x20; \<br />\<br />
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,55:0F766E,100:111827&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0891B2,55:0F766E,100:111827\&height=100\&section=footer)" alt="Decorative footer" width="100%" />
-\</div>
-\`\`\`
+<div align="center">
+  <br />
+  <i>“Stay curious. Keep building. Let the work speak.”</i>
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,55:0F766E,100:111827&height=100&section=footer" alt="Decorative footer" width="100%" />
+</div>
