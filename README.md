@@ -36,7 +36,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 
 - 🎯 **Current focus:** Building practical, job-ready Data Analytics skills.
 - 🧭 **Long-term direction:** Data Engineering and scalable data workflows.
-- 🧰 **What I'm working with:** SQL, Python, MySQL, PostgreSQL, Git, Docker, and Bash.
+- 🧰 **What I'm working with:** EXCEL, POWER BI, SQL, Python, MySQL, PostgreSQL, Git, Docker, and Bash.
 - 📌 **My approach:** Learn by building, document the process, and explain the results clearly.
 
 ## 🧩 What You'll Find in My Portfolio
