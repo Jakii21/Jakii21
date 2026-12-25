@@ -12,13 +12,13 @@
   <h3>Turning raw data into useful insights — and building toward the systems behind them.</h3>
 
   <p>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME">
+    <a href="https://github.com/Jakii21">
       <img src="https://img.shields.io/badge/GitHub-View%20my%20work-181717?style=for-the-badge&logo=github" alt="GitHub" />
     </a>
     <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:YOUR_EMAIL@example.com">
+    <a href="mailto:jaabasola08.com">
       <img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
   </p>
@@ -188,7 +188,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 I'm always glad to connect with fellow data professionals, learn from the community, and hear about opportunities to contribute and grow.
 
 - **LinkedIn:** [YOUR_LINKEDIN_URL]
-- **Email:** [YOUR_EMAIL@example.com]
+- **Email:** jaabasola08@gmail.com
 - **Portfolio / Resume:** [YOUR_PORTFOLIO_OR_RESUME_URL]
 
 <div align="center">
