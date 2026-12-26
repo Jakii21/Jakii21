@@ -30,7 +30,7 @@
 
 ## 👋 About Me
 
-Hi, I'm **Aiki** — an aspiring **Data Analyst** working toward a future in **Data Engineering**.
+Hi, I'm **Aiki** an aspiring **Data Analyst** working toward a future in **Data Engineering**.
 
 I enjoy exploring datasets, asking better questions, and using data to support clear, practical decisions. My immediate goal is to grow into a Data Analyst role; alongside that, I'm building the foundations for Data Engineering: databases, data workflows, and reliable pipelines.
 
@@ -44,7 +44,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>📊 Data Analytics</h3>
+      <h3>Data Analytics</h3>
       <p>Projects focused on turning data into understandable findings.</p>
       <ul>
         <li>Data cleaning and preparation</li>
@@ -54,7 +54,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Data Engineering</h3>
+      <h3>⚙️Data Engineering</h3>
       <p>Projects as I develop the skills to build dependable data workflows.</p>
       <ul>
         <li>Data ingestion and transformation</li>
@@ -74,7 +74,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 
 <!-- PROJECT 1: AgriPrice Monitor — real project (Data Analytics + Data Engineering). -->
 <details open>
-  <summary><strong>🌾 AgriPrice Monitor — Philippine Agricultural Market Price Monitoring &amp; Analytics System</strong> · <code>Data Analytics</code> · <code>Data Engineering</code></summary>
+  <summary><strong>🌾 AgriPrice Monitor - Philippine Agricultural Market Price Monitoring &amp; Analytics System</strong> · <code>Data Analytics</code> · <code>Data Engineering</code></summary>
   <br />
 
   **The question:** How do agricultural commodity prices differ across public markets in Parañaque, Las Piñas, and Muntinlupa — and how can that price data be collected, cleaned, and refreshed automatically instead of by hand?
