@@ -74,7 +74,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 
 <!-- PROJECT 1: AgriPrice Monitor — real project (Data Analytics + Data Engineering). -->
 <details open>
-  <summary><strong>🌾 AgriPrice Monitor - Philippine Agricultural Market Price Monitoring &amp; Analytics System</strong> · <code>Data Analytics</code> · <code>Data Engineering</code></summary>
+  <summary><strong>🌾Philippine Agricultural Market Price Monitoring &amp; Analytics System</strong> · <code>Data Analytics</code> · <code>Data Engineering</code></summary>
   <br />
 
   **The question:** How do agricultural commodity prices differ across public markets in Parañaque, Las Piñas, and Muntinlupa — and how can that price data be collected, cleaned, and refreshed automatically instead of by hand?
