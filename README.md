@@ -44,7 +44,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Data Analytics</h3>
+      <h3>  Data Analytics</h3>
       <p>Projects focused on turning data into understandable findings.</p>
       <ul>
         <li>Data cleaning and preparation</li>
@@ -54,7 +54,7 @@ I enjoy exploring datasets, asking better questions, and using data to support c
       </ul>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️Data Engineering</h3>
+      <h3>  Data Engineering</h3>
       <p>Projects as I develop the skills to build dependable data workflows.</p>
       <ul>
         <li>Data ingestion and transformation</li>
